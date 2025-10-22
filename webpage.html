@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #2a2aff;
+    }
+
+    p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    a {
+      color: #b22222;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    #changeable {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #ddd;
+      cursor: pointer;
+      display: inline-block;
+      user-select: none;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    #changeable:hover {
+      background-color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to My Webpage</h1>
+  <p>This is my webpage. I am currently learning JavaScript, CSS, and HTML. Please bear with me...</p>
+  <p>Please visit <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">w3schools.com</a> for more information.</p>
+
+  <div id="changeable">Click me to change this text!</div>
+
+  <script>
+    
+    document.addEventListener('DOMContentLoaded', () => {
+      const changeableDiv = document.getElementById('changeable');
+
+      changeableDiv.addEventListener('click', () => {
+        changeableDiv.textContent = "You clicked me! The text has changed.";
+        changeableDiv.style.backgroundColor = "#aaffaa";
+      });
+    });
+  </script>
+
+</body>
+</html>
