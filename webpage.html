@@ -44,6 +44,23 @@
     #changeable:hover {
       background-color: #ccc;
     }
+
+    #clickButton {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    #clickButton:hover {
+      background-color: #0056b3;
+    }
   </style>
 </head>
 <body>
@@ -54,14 +71,21 @@
 
   <div id="changeable">Click me to change this text!</div>
 
+  <!-- New Button -->
+  <button id="clickButton">Click Me</button>
+
   <script>
-    
     document.addEventListener('DOMContentLoaded', () => {
       const changeableDiv = document.getElementById('changeable');
+      const clickButton = document.getElementById('clickButton');
 
       changeableDiv.addEventListener('click', () => {
         changeableDiv.textContent = "You clicked me! The text has changed.";
         changeableDiv.style.backgroundColor = "#aaffaa";
+      });
+
+      clickButton.addEventListener('click', () => {
+        alert("Button clicked!");
       });
     });
   </script>
